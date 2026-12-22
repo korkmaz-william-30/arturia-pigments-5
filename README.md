@@ -62,3 +62,4 @@ Adopt one habit from day one: assign every modulation you add to a Macro immedia
 Arturia and Pigments are trademarks of Arturia. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Behaviour and available features depend on the installed version and host DAW.
 
 <!-- m:c8c70c4267 -->
+
